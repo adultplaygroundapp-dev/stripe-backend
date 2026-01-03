@@ -1,6 +1,6 @@
 certifi==2023.7.22
 chardet==3.0.4
-Click==7.0
+Click==8.3.1
 Flask==2.3.3
 idna==3.3
 itsdangerous==2.1.2
